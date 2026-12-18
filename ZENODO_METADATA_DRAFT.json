@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "title": "Stranded Assets on Two Wheels: Modelling Asset-Finance Collateral Exposure to Kenya's Proposed 15-Year Motorcycle Retirement Rule",
+    "upload_type": "publication",
+    "publication_type": "workingpaper",
+    "publication_date": "2026-12-18",
+    "creators": [
+      {
+        "name": "John Apollos Olal Onyango",
+        "affiliation": "BSc Data Science & Analytics, JKUAT SCIT",
+        "orcid": "0009-0009-5664-0465"
+      }
+    ],
+    "description": "This independent working paper models scenario-bounded collateral, residual-value, LTV, and rider-affordability exposure under Kenya's proposed 15-year motorcycle retirement rule. It uses EPRA registration cohorts, survival parameters, published market projections, and transparent credit and value scenarios. Original report text, documentation, and derived tables are licensed CC BY 4.0; Python source code is licensed MIT. Declare both licenses for the mixed-license deposit and retain the included license files. This is independent research by the author. It is not a supervised academic output and has not been reviewed or endorsed by any university, lender, regulator or employer. Comments and corrections are welcome and will be incorporated in versioned releases. The model is not a lender solvency assessment. No public source retrieved provides a lender's motorcycle age and outstanding-balance distribution, so institution-specific exposure cannot be measured from these sources.",
+    "access_right": "open",
+    "license": "CC-BY-4.0",
+    "keywords": [
+      "Kenya",
+      "motorcycles",
+      "asset finance",
+      "collateral",
+      "residual value",
+      "electric mobility",
+      "regulatory transition",
+      "scenario modelling"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://www.epra.go.ke/sites/default/files/2026-12/PSSR-Report.pdf",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://doi.org/10.1016/j.aftran.2026.100114",
+        "relation": "references",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://doi.org/10.17632/nv3rkn24zv.1",
+        "relation": "references",
+        "scheme": "doi"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Add the archived DOI when it is assigned."
+title: "Stranded Assets on Two Wheels: Modelling Asset-Finance Collateral Exposure to Kenya's Proposed 15-Year Motorcycle Retirement Rule"
+authors:
+  - family-names: Onyango
+    given-names: John Apollos Olal
+    affiliation: "BSc Data Science & Analytics, JKUAT SCIT"
+    orcid: "https://orcid.org/0009-0009-5664-0465"
+type: software
+version: 1.0.0
+date-released: 2026-12-18
+license: CC-BY-4.0

@@ -1,0 +1,3 @@
+sample_definition,sample_size,median_asking_price_kes,minimum_asking_price_kes,maximum_asking_price_kes,interpretation
+all_usable_listings,6,58500.0,45000,95000,Small selected asking-price sample used only to check scenario band plausibility; not a market valuation or transaction-price estimate.
+excluding_modified_2014_tvs,5,55000,45000,75000,Small selected asking-price sample used only to check scenario band plausibility; not a market valuation or transaction-price estimate.

@@ -1,0 +1,3 @@
+valuation_state,scenario_combinations,combinations_over_100pct,share_of_scenario_combinations_over_100pct,interpretation
+pre_policy,60,48,0.8,equally weighted assumption combinations; not a share of actual loans
+post_policy,60,60,1.0,equally weighted assumption combinations; not a share of actual loans

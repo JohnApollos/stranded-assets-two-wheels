@@ -1,0 +1,5 @@
+replacement_type,scenario_combinations,combinations_over_12_months,share_of_scenario_combinations_over_12_months,interpretation
+all_replacement_types,24,16,0.6666666666666666,equally weighted constructed scenarios; not a share of riders
+ice_low,8,1,0.125,equally weighted constructed scenarios; not a share of riders
+ice_high,8,7,0.875,equally weighted constructed scenarios; not a share of riders
+electric,8,8,1.0,equally weighted constructed scenarios; not a share of riders

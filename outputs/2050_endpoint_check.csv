@@ -1,0 +1,3 @@
+assessment_year,last_ice_registration_year,last_ice_cohort_age_years,retirement_age_years,strict_cutoff_applies_to_last_ice_cohort,sales_path_assumption,remaining_ice_cohorts_under_strict_cutoff,full_epra_table_6_2_reproduced,interpretation
+2050,2034,16,15,True,2035 100% zero-emission new-sales target; 2034 is the last possible ICE registration year,0,False,endpoint-only consistency check; assumes no exemptions and does not reconstruct annual ICE sales or total-fleet denominator
+2050,2035,15,15,True,Conservative boundary case allows last ICE registrations in 2035,0,False,endpoint-only consistency check; assumes no exemptions and does not reconstruct annual ICE sales or total-fleet denominator

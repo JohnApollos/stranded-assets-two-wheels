@@ -1,0 +1,232 @@
+file,column,description,unit_or_values
+data/external_observations.csv,observation_id,Unique identifier for a structured public-source observation.,Text/category or metric-specific value
+data/external_observations.csv,source_id,Identifier linking an observation to its source-register entry.,Text/category or metric-specific value
+data/external_observations.csv,topic,"Value describing topic for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/external_observations.csv,measure,"Value describing measure for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/external_observations.csv,value,Numeric source value for a policy baseline or structured observation.,Text/category or metric-specific value
+data/external_observations.csv,unit,Unit reported for the source value or measure.,Text/category or metric-specific value
+data/external_observations.csv,period,"Value describing period for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/external_observations.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+data/ice_registrations.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+data/ice_registrations.csv,registrations,Number of motorcycles registered in the cohort year.,Count
+data/knbs_epra_registration_comparison.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+data/knbs_epra_registration_comparison.csv,knbs_motor_and_autocycles,KNBS count for motor vehicles and autocycles as published.,Text/category or metric-specific value
+data/knbs_epra_registration_comparison.csv,knbs_three_wheelers,KNBS three-wheeler registration count.,Text/category or metric-specific value
+data/knbs_epra_registration_comparison.csv,knbs_total_motorcycles,KNBS published total for compared motorcycle categories.,Text/category or metric-specific value
+data/knbs_epra_registration_comparison.csv,epra_ice_two_wheelers,EPRA annual ICE two-wheeler registrations for the year.,Text/category or metric-specific value
+data/market_price_observations.csv,observation_id,Unique identifier for a structured public-source observation.,Text/category or metric-specific value
+data/market_price_observations.csv,source_id,Identifier linking an observation to its source-register entry.,Text/category or metric-specific value
+data/market_price_observations.csv,observed_on,"Value describing observed on for the row; consult adjacent source, notes, or interpretation fields for context.",Date
+data/market_price_observations.csv,source_date,"Value describing source date for the row; consult adjacent source, notes, or interpretation fields for context.",Date
+data/market_price_observations.csv,listing_posted_display,Posting date or relative-age label displayed on the listing page at capture.,Text/category or metric-specific value
+data/market_price_observations.csv,price_category,Evidence class for the price observation.,Text/category or metric-specific value
+data/market_price_observations.csv,vehicle,"Value describing vehicle for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/market_price_observations.csv,model_year,"Value describing model year for the row; consult adjacent source, notes, or interpretation fields for context.",Calendar year
+data/market_price_observations.csv,price_kes,Observed listed or reported price in Kenyan shillings.,KES
+data/market_price_observations.csv,price_basis,"Basis of the price observation, such as asking price or secondary reported price.",Text/category or metric-specific value
+data/market_price_observations.csv,condition,"Value describing condition for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/market_price_observations.csv,battery_status,"Value describing battery status for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/market_price_observations.csv,location,"Value describing location for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/market_price_observations.csv,source_url,Public URL for the observation or source record.,Text/category or metric-specific value
+data/market_price_observations.csv,include_in_affordability,Whether the observation is included in affordability calculations.,Boolean
+data/market_price_observations.csv,caveat,Observation-specific qualification or limitation.,Text/category or metric-specific value
+data/policy_market_baselines.csv,baseline_id,"Value describing baseline id for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/policy_market_baselines.csv,source_id,Identifier linking an observation to its source-register entry.,Text/category or metric-specific value
+data/policy_market_baselines.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+data/policy_market_baselines.csv,measure,"Value describing measure for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/policy_market_baselines.csv,value,Numeric source value for a policy baseline or structured observation.,Text/category or metric-specific value
+data/policy_market_baselines.csv,unit,Unit reported for the source value or measure.,Text/category or metric-specific value
+data/policy_market_baselines.csv,source_reference,"Value describing source reference for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/policy_market_baselines.csv,notes,"Additional source, definition, or scenario notes.",Text/category or metric-specific value
+data/scenario_parameters.csv,parameter,Scenario or model parameter name.,Text/category or metric-specific value
+data/scenario_parameters.csv,value,Numeric source value for a policy baseline or structured observation.,Text/category or metric-specific value
+data/scenario_parameters.csv,unit,Unit reported for the source value or measure.,Text/category or metric-specific value
+data/scenario_parameters.csv,classification,"Evidence or parameter classification, such as source fact or scenario assumption.",Text/category or metric-specific value
+data/scenario_parameters.csv,source_or_basis,"Value describing source or basis for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+data/scenario_parameters.csv,notes,"Additional source, definition, or scenario notes.",Text/category or metric-specific value
+data/source_register.csv,source_id,Identifier linking an observation to its source-register entry.,Text/category or metric-specific value
+data/source_register.csv,title,Title of the cited source.,Text/category or metric-specific value
+data/source_register.csv,publisher,Publisher or issuing organization for the source.,Text/category or metric-specific value
+data/source_register.csv,publication_date,Source publication date or best available publication period.,Date
+data/source_register.csv,url,Public URL for the source.,Text/category or metric-specific value
+data/source_register.csv,source_type,"Kind of source (regulator report, listing, company page, etc.).",Text/category or metric-specific value
+data/source_register.csv,retrieval_status,Description of source retrieval and availability.,Text/category or metric-specific value
+data/source_register.csv,notes,"Additional source, definition, or scenario notes.",Text/category or metric-specific value
+outputs/2050_endpoint_check.csv,assessment_year,"Calendar year at which fleet, cohort, or rule status is assessed.",Calendar year
+outputs/2050_endpoint_check.csv,last_ice_registration_year,"Value describing last ice registration year for the row; consult adjacent source, notes, or interpretation fields for context.",Calendar year
+outputs/2050_endpoint_check.csv,last_ice_cohort_age_years,"Value describing last ice cohort age years for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/2050_endpoint_check.csv,retirement_age_years,"Value describing retirement age years for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/2050_endpoint_check.csv,strict_cutoff_applies_to_last_ice_cohort,Whether the strict age rule applies to the last assumed ICE cohort in the assessment year.,Boolean
+outputs/2050_endpoint_check.csv,sales_path_assumption,"Value describing sales path assumption for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/2050_endpoint_check.csv,remaining_ice_cohorts_under_strict_cutoff,Count of ICE cohorts remaining under the endpoint strict-age-cutoff scenario.,Count
+outputs/2050_endpoint_check.csv,full_epra_table_6_2_reproduced,Whether the endpoint calculation reproduces EPRA Table 6-2 in full.,Boolean
+outputs/2050_endpoint_check.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/affordability_scenarios.csv,daily_gross_income_kes,Scenario gross rider income per operating day.,KES
+outputs/affordability_scenarios.csv,net_income_share,Assumed fraction of gross rider income treated as net income.,Fraction (0?1)
+outputs/affordability_scenarios.csv,operating_days_per_month,Assumed rider operating days in a month.,Text/category or metric-specific value
+outputs/affordability_scenarios.csv,monthly_net_income_kes,"Scenario monthly net income from assumed daily income, net share, and operating days.",KES
+outputs/affordability_scenarios.csv,replacement_type,"Value describing replacement type for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/affordability_scenarios.csv,replacement_cost_kes,Scenario or observed replacement cost amount in Kenyan shillings.,KES
+outputs/affordability_scenarios.csv,months_of_net_income,Replacement price divided by scenario monthly net income.,Months
+outputs/affordability_scenarios.csv,exceeds_12_months,"Value describing exceeds 12 months for the row; consult adjacent source, notes, or interpretation fields for context.",Months
+outputs/affordability_scenarios.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/affordability_summary.csv,replacement_type,"Value describing replacement type for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/affordability_summary.csv,scenario_combinations,Number of constructed combinations in the scenario grid.,Count
+outputs/affordability_summary.csv,combinations_over_12_months,Count of constructed affordability scenarios exceeding 12 months.,Months
+outputs/affordability_summary.csv,share_of_scenario_combinations_over_12_months,Fraction of constructed affordability scenarios above 12 months.,Fraction (0?1)
+outputs/affordability_summary.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/annual_exposure_fan_chart.csv,onset_year,Calendar year in which the policy is assumed to begin.,Calendar year
+outputs/annual_exposure_fan_chart.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/annual_exposure_fan_chart.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+outputs/annual_exposure_fan_chart.csv,forced_retirements,Modeled annual forced-retirement count.,Count
+outputs/annual_exposure_fan_chart.csv,aggregate_stranded_balance_p05_kes,Scenario or observed aggregate stranded balance p05 amount in Kenyan shillings.,KES
+outputs/annual_exposure_fan_chart.csv,aggregate_stranded_balance_p50_kes,Scenario or observed aggregate stranded balance p50 amount in Kenyan shillings.,KES
+outputs/annual_exposure_fan_chart.csv,aggregate_stranded_balance_p95_kes,Scenario or observed aggregate stranded balance p95 amount in Kenyan shillings.,KES
+outputs/annual_exposure_fan_chart.csv,aggregate_stranded_balance_mean_kes,Scenario or observed aggregate stranded balance mean amount in Kenyan shillings.,KES
+outputs/annual_exposure_fan_chart.csv,iterations,Number of Monte Carlo draws used for the reported summary.,Count
+outputs/annual_exposure_fan_chart.csv,seed,Fixed pseudorandom seed used for reproducibility.,Text/category or metric-specific value
+outputs/annual_exposure_fan_chart.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/credit_exposure_scenarios.csv,onset_year,Calendar year in which the policy is assumed to begin.,Calendar year
+outputs/credit_exposure_scenarios.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+outputs/credit_exposure_scenarios.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/credit_exposure_scenarios.csv,channel,"Value describing channel for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/credit_exposure_scenarios.csv,credit_share,Assumed share of affected vehicles with an associated loan.,Fraction (0?1)
+outputs/credit_exposure_scenarios.csv,balance_per_loan_kes,Scenario outstanding loan balance per financed motorcycle.,KES
+outputs/credit_exposure_scenarios.csv,estimated_retirements,"Value describing estimated retirements for the row; consult adjacent source, notes, or interpretation fields for context.",Count
+outputs/credit_exposure_scenarios.csv,estimated_loans_with_balance,"Value describing estimated loans with balance for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/credit_exposure_scenarios.csv,stranded_balance_kes,Scenario or observed stranded balance amount in Kenyan shillings.,KES
+outputs/credit_exposure_scenarios.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,outcome,"Value describing outcome for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,driver,"Value describing driver for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,low_outcome,"Value describing low outcome for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,baseline_outcome,"Value describing baseline outcome for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,high_outcome,"Value describing high outcome for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,range_width,"Value describing range width for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/driver_sensitivity.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/fleet_validation.csv,assessment_year,"Calendar year at which fleet, cohort, or rule status is assessed.",Calendar year
+outputs/fleet_validation.csv,modeled_operating_ice_2w,Modeled operating ICE two-wheeler fleet for the validation year.,Text/category or metric-specific value
+outputs/fleet_validation.csv,published_epra_operating_ice_2w,EPRA published operating ICE two-wheeler fleet benchmark.,Text/category or metric-specific value
+outputs/fleet_validation.csv,difference_vehicles,Difference between modeled and published fleet counts.,Count
+outputs/fleet_validation.csv,difference_percent,Percentage difference between modeled and published fleet totals.,Percent
+outputs/fleet_validation.csv,validation_passed,Whether the model is within the configured fleet-validation tolerance.,Boolean
+outputs/fleet_validation.csv,source_reference,"Value describing source reference for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/forced_retirement_scenarios.csv,onset_year,Calendar year in which the policy is assumed to begin.,Calendar year
+outputs/forced_retirement_scenarios.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+outputs/forced_retirement_scenarios.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/forced_retirement_scenarios.csv,estimated_forced_retirements,Modeled forced retirements in the stated calendar year and survival case.,Count
+outputs/ltv_scenarios.csv,outstanding_balance_kes,Scenario outstanding loan balance per vehicle.,KES
+outputs/ltv_scenarios.csv,pre_policy_used_value_kes,Scenario or observed pre policy used value amount in Kenyan shillings.,KES
+outputs/ltv_scenarios.csv,post_policy_scrap_value_kes,Scenario or observed post policy scrap value amount in Kenyan shillings.,KES
+outputs/ltv_scenarios.csv,scrap_value_classification,"Value describing scrap value classification for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/ltv_scenarios.csv,pre_policy_ltv,Outstanding balance divided by assumed pre-policy used value.,Text/category or metric-specific value
+outputs/ltv_scenarios.csv,post_policy_ltv,Outstanding balance divided by assumed post-policy collateral value; blank if collateral value is zero.,Text/category or metric-specific value
+outputs/ltv_scenarios.csv,pre_policy_over_100pct,Whether the constructed pre-policy LTV exceeds 100%.,Boolean
+outputs/ltv_scenarios.csv,post_policy_over_100pct,Whether post-policy LTV exceeds 100% or post-policy collateral value is zero.,Boolean
+outputs/ltv_scenarios.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/ltv_summary.csv,valuation_state,Pre-policy or post-policy state for an LTV summary.,Text/category or metric-specific value
+outputs/ltv_summary.csv,scenario_combinations,Number of constructed combinations in the scenario grid.,Count
+outputs/ltv_summary.csv,combinations_over_100pct,Count of constructed scenarios whose LTV exceeds 100%.,Count
+outputs/ltv_summary.csv,share_of_scenario_combinations_over_100pct,Fraction of constructed LTV scenarios above 100%.,Fraction (0?1)
+outputs/ltv_summary.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/market_price_affordability.csv,observation_id,Unique identifier for a structured public-source observation.,Text/category or metric-specific value
+outputs/market_price_affordability.csv,source_id,Identifier linking an observation to its source-register entry.,Text/category or metric-specific value
+outputs/market_price_affordability.csv,price_category,Evidence class for the price observation.,Text/category or metric-specific value
+outputs/market_price_affordability.csv,vehicle,"Value describing vehicle for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/market_price_affordability.csv,price_kes,Observed listed or reported price in Kenyan shillings.,KES
+outputs/market_price_affordability.csv,price_basis,"Basis of the price observation, such as asking price or secondary reported price.",Text/category or metric-specific value
+outputs/market_price_affordability.csv,observed_on,"Value describing observed on for the row; consult adjacent source, notes, or interpretation fields for context.",Date
+outputs/market_price_affordability.csv,source_url,Public URL for the observation or source record.,Text/category or metric-specific value
+outputs/market_price_affordability.csv,daily_gross_income_kes,Scenario gross rider income per operating day.,KES
+outputs/market_price_affordability.csv,net_income_share,Assumed fraction of gross rider income treated as net income.,Fraction (0?1)
+outputs/market_price_affordability.csv,operating_days_per_month,Assumed rider operating days in a month.,Text/category or metric-specific value
+outputs/market_price_affordability.csv,monthly_net_income_kes,"Scenario monthly net income from assumed daily income, net share, and operating days.",KES
+outputs/market_price_affordability.csv,months_of_net_income,Replacement price divided by scenario monthly net income.,Months
+outputs/market_price_affordability.csv,exceeds_12_months,"Value describing exceeds 12 months for the row; consult adjacent source, notes, or interpretation fields for context.",Months
+outputs/market_price_affordability.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/market_price_affordability_summary.csv,observation_id,Unique identifier for a structured public-source observation.,Text/category or metric-specific value
+outputs/market_price_affordability_summary.csv,source_id,Identifier linking an observation to its source-register entry.,Text/category or metric-specific value
+outputs/market_price_affordability_summary.csv,price_category,Evidence class for the price observation.,Text/category or metric-specific value
+outputs/market_price_affordability_summary.csv,vehicle,"Value describing vehicle for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/market_price_affordability_summary.csv,price_kes,Observed listed or reported price in Kenyan shillings.,KES
+outputs/market_price_affordability_summary.csv,income_scenario_combinations,"Value describing income scenario combinations for the row; consult adjacent source, notes, or interpretation fields for context.",Count
+outputs/market_price_affordability_summary.csv,combinations_over_12_months,Count of constructed affordability scenarios exceeding 12 months.,Months
+outputs/market_price_affordability_summary.csv,share_of_income_scenarios_over_12_months,Fraction of constructed income scenarios above 12 months.,Fraction (0?1)
+outputs/market_price_affordability_summary.csv,minimum_months,"Value describing minimum months for the row; consult adjacent source, notes, or interpretation fields for context.",Months
+outputs/market_price_affordability_summary.csv,maximum_months,"Value describing maximum months for the row; consult adjacent source, notes, or interpretation fields for context.",Months
+outputs/market_price_affordability_summary.csv,source_url,Public URL for the observation or source record.,Text/category or metric-specific value
+outputs/market_price_affordability_summary.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,measure,"Value describing measure for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,unit,Unit reported for the source value or measure.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,p05,5th percentile of the stated scenario or simulation distribution.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,p50,Median (50th percentile) of the stated scenario or simulation distribution.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,p95,95th percentile of the stated scenario or simulation distribution.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,mean,Arithmetic mean across the stated scenario or draws.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,minimum,Minimum across the stated scenario or draws.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,maximum,Maximum across the stated scenario or draws.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,iterations,Number of Monte Carlo draws used for the reported summary.,Count
+outputs/monte_carlo_summary.csv,seed,Fixed pseudorandom seed used for reproducibility.,Text/category or metric-specific value
+outputs/monte_carlo_summary.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/replacement_volume_vs_market.csv,onset_year,Calendar year in which the policy is assumed to begin.,Calendar year
+outputs/replacement_volume_vs_market.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+outputs/replacement_volume_vs_market.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/replacement_volume_vs_market.csv,estimated_forced_retirements,Modeled forced retirements in the stated calendar year and survival case.,Count
+outputs/replacement_volume_vs_market.csv,2025_total_new_2w_registrations,Actual total new two-wheeler registrations in 2025.,Count
+outputs/replacement_volume_vs_market.csv,2025_new_e2w_registrations,Actual new electric two-wheeler registrations in 2025.,Count
+outputs/replacement_volume_vs_market.csv,2030_projected_total_new_2w_registrations,EPRA-projected total new two-wheeler registrations in 2030.,Count
+outputs/replacement_volume_vs_market.csv,2030_projected_new_e2w_registrations,EPRA-projected new electric two-wheeler registrations in 2030.,Count
+outputs/replacement_volume_vs_market.csv,multiple_of_2025_total_new_2w,Retirement count divided by actual total new two-wheeler registrations in 2025.,Ratio (multiple)
+outputs/replacement_volume_vs_market.csv,multiple_of_2025_new_e2w,Retirement count divided by actual new electric two-wheeler registrations in 2025.,Ratio (multiple)
+outputs/replacement_volume_vs_market.csv,multiple_of_2030_projected_total_new_2w,Retirement count divided by EPRA-projected total new two-wheeler registrations in 2030.,Ratio (multiple)
+outputs/replacement_volume_vs_market.csv,multiple_of_2030_projected_new_e2w,Retirement count divided by EPRA-projected new electric two-wheeler registrations in 2030.,Ratio (multiple)
+outputs/replacement_volume_vs_market.csv,full_replacement_hypothetical,True when every forced retirement is hypothetically counted as a new replacement registration.,Boolean
+outputs/replacement_volume_vs_market.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/residual_value_by_cohort.csv,onset_year,Calendar year in which the policy is assumed to begin.,Calendar year
+outputs/residual_value_by_cohort.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/residual_value_by_cohort.csv,registration_year,"Value describing registration year for the row; consult adjacent source, notes, or interpretation fields for context.",Calendar year
+outputs/residual_value_by_cohort.csv,age_years,"Value describing age years for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/residual_value_by_cohort.csv,registrations,Number of motorcycles registered in the cohort year.,Count
+outputs/residual_value_by_cohort.csv,survival_probability,Modeled probability that the cohort remains in service at the stated age.,Text/category or metric-specific value
+outputs/residual_value_by_cohort.csv,surviving_vehicles,"Value describing surviving vehicles for the row; consult adjacent source, notes, or interpretation fields for context.",Count
+outputs/residual_value_scenarios.csv,onset_year,Calendar year in which the policy is assumed to begin.,Calendar year
+outputs/residual_value_scenarios.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/residual_value_scenarios.csv,surviving_age_12_to_15_vehicles,"Value describing surviving age 12 to 15 vehicles for the row; consult adjacent source, notes, or interpretation fields for context.",Count
+outputs/residual_value_scenarios.csv,used_value_per_vehicle_kes,Assumed pre-policy used-market value per vehicle.,KES
+outputs/residual_value_scenarios.csv,scrap_value_per_vehicle_kes,Assumed per-vehicle post-policy scrap/residual value.,KES
+outputs/residual_value_scenarios.csv,scrap_value_classification,"Value describing scrap value classification for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/residual_value_scenarios.csv,pre_policy_value_kes,Scenario or observed pre policy value amount in Kenyan shillings.,KES
+outputs/residual_value_scenarios.csv,post_policy_value_kes,Scenario or observed post policy value amount in Kenyan shillings.,KES
+outputs/residual_value_scenarios.csv,value_at_risk_kes,Aggregate assumed pre-policy value less post-policy residual value.,KES
+outputs/residual_value_scenarios.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/roadworthiness_first_sensitivity.csv,policy_onset_year,Calendar year selected as policy onset in the transition scenario.,Calendar year
+outputs/roadworthiness_first_sensitivity.csv,inspection_first_grace_years,"Value describing inspection first grace years for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/roadworthiness_first_sensitivity.csv,age_rule_enforcement_year,"Value describing age rule enforcement year for the row; consult adjacent source, notes, or interpretation fields for context.",Calendar year
+outputs/roadworthiness_first_sensitivity.csv,year,"Calendar year for a cohort, baseline, projection, or modeled result.",Calendar year
+outputs/roadworthiness_first_sensitivity.csv,survival_case,"Survival-model case: central Weibull, lower-survival Weibull, or fixed-13-year sensitivity.",Text/category or metric-specific value
+outputs/roadworthiness_first_sensitivity.csv,estimated_age_rule_retirements,Modeled retirements attributable to age-rule enforcement.,Count
+outputs/roadworthiness_first_sensitivity.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/source_hash_manifest.csv,record_type,"Manifest row type distinguishing external sources, project inputs, and snapshots.",Text/category or metric-specific value
+outputs/source_hash_manifest.csv,source_id_or_file,External source identifier or project-input label in the checksum manifest.,Text/category or metric-specific value
+outputs/source_hash_manifest.csv,source_file,Project-relative path to a hashed local input or retained extract.,Text/category or metric-specific value
+outputs/source_hash_manifest.csv,source_url,Public URL for the observation or source record.,Text/category or metric-specific value
+outputs/source_hash_manifest.csv,source_version_or_date,"Value describing source version or date for the row; consult adjacent source, notes, or interpretation fields for context.",Text/category or metric-specific value
+outputs/source_hash_manifest.csv,hash_date,"Value describing hash date for the row; consult adjacent source, notes, or interpretation fields for context.",Date
+outputs/source_hash_manifest.csv,reference,"Table, section, annex, or other locator within the cited source.",Text/category or metric-specific value
+outputs/source_hash_manifest.csv,sha256,SHA-256 checksum of the retained local file or captured response body.,Hexadecimal SHA-256 digest
+outputs/source_hash_manifest.csv,local_copy_retained,Whether the listed local file or extract is retained in the project.,Boolean
+outputs/source_hash_manifest.csv,hash_class,"Checksum class: retained extract, non-retained response body, local input, or unhashed.",Text/category or metric-specific value
+outputs/source_hash_manifest.csv,scope_note,Checksum scope and evidence limitations for the manifest row.,Text/category or metric-specific value
+outputs/used_price_sample_summary.csv,sample_definition,Definition of which used-bike asking listings are included in this statistic.,Text/category or metric-specific value
+outputs/used_price_sample_summary.csv,sample_size,Number of observations in the defined sample.,Count
+outputs/used_price_sample_summary.csv,median_asking_price_kes,Median eligible asking price in the defined used-listing sample.,KES
+outputs/used_price_sample_summary.csv,minimum_asking_price_kes,Lowest eligible asking price in the defined used-listing sample.,KES
+outputs/used_price_sample_summary.csv,maximum_asking_price_kes,Highest eligible asking price in the defined used-listing sample.,KES
+outputs/used_price_sample_summary.csv,interpretation,"Plain-language scope, assumption, or caveat for this row.",Text/category or metric-specific value
+outputs/release_number_audit.csv,claim,Numerical claim or model input checked for release.,Text
+outputs/release_number_audit.csv,source_csv,Project-relative CSV containing the source value or regenerated result.,Relative file path
+outputs/release_number_audit.csv,source_filter,Row filters or input key used to select the source value.,Text
+outputs/release_number_audit.csv,source_field_or_aggregation,Source column or aggregation used to derive the checked value.,Text
+outputs/release_number_audit.csv,computed_value,Unrounded value or delimited source values used for verification.,Numeric/text
+outputs/release_number_audit.csv,reported_value,Rounded or formatted value as stated in the release document.,Text
+outputs/release_number_audit.csv,unit,Unit attached to the checked figure.,Text
+outputs/release_number_audit.csv,status,Audit status describing the match to regenerated output or documented input.,Text

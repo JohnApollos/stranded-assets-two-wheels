@@ -1,0 +1,10 @@
+outcome,driver,low_outcome,baseline_outcome,high_outcome,range_width,interpretation
+onset_aggregate_stranded_balance_kes,onset_year,1124753845.014374,1646101566.7249973,1986571266.8711066,861817421.8567326,one-at-a-time; baseline onset_year=2030
+onset_aggregate_stranded_balance_kes,survival_case,0.0,1646101566.7249973,1646101566.7249973,1646101566.7249973,one-at-a-time; baseline survival_case=central
+onset_aggregate_stranded_balance_kes,aggregate_credit_share,823050783.3624986,1646101566.7249973,2469152350.0874963,1646101566.7249975,one-at-a-time; baseline aggregate_credit_share=0.1
+onset_aggregate_stranded_balance_kes,balance_per_loan_kes,1097401044.4833317,1646101566.7249973,2194802088.9666634,1097401044.4833317,one-at-a-time; baseline balance_per_loan_kes=90000
+gross_residual_value_kes,onset_year,13279230863.160215,14011052529.243889,17996984002.968773,4717753139.8085575,one-at-a-time sensitivity; not a probability attribution
+gross_residual_value_kes,survival_case,9998524138.944227,14011052529.243889,14011052529.243889,4012528390.2996616,one-at-a-time sensitivity; not a probability attribution
+gross_residual_value_kes,used_value_per_vehicle_kes,8006315730.996508,14011052529.243889,20015789327.49127,12009473596.49476,one-at-a-time sensitivity; not a probability attribution
+replacement_months_of_net_income,replacement_cost_kes,8.441558441558442,12.987012987012987,13.311688311688311,4.870129870129869,one-at-a-time; baseline replacement_cost_kes=200000
+replacement_months_of_net_income,monthly_net_income_kes,11.806375442739078,12.987012987012987,20.0,8.193624557260922,one-at-a-time; baseline monthly_net_income_kes=15400.0

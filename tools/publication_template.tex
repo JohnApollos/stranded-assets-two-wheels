@@ -1,0 +1,71 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{Georgia}
+  \setsansfont{Arial}
+  \setmonofont{Consolas}
+\else
+  \PackageError{publication-template}{XeLaTeX is required}{Use xelatex as the PDF engine.}
+\fi
+\usepackage[a4paper,margin=2.5cm,headheight=16pt,headsep=6mm,footskip=12mm]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{calc}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{etoolbox}
+\newcommand{\real}[1]{#1}
+\AtBeginEnvironment{longtable}{\small}
+\usepackage{titlesec}
+\titleformat{\section}{\sffamily\bfseries\Large}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large}{\thesubsection}{0.75em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\normalsize}{\thesubsubsection}{0.75em}{}
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{3pt}
+\setcounter{secnumdepth}{3}
+\usepackage{xurl}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=blue,
+  citecolor=black,
+  pdftitle={$title$},
+  pdfauthor={$author$},
+  pdfsubject={$subject$},
+  pdfkeywords={$for(keywords)$$keywords$$sep$; $endfor$},
+  pdfcreator={Pandoc and XeLaTeX}
+}
+\usepackage{bookmark}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily STRANDED ASSETS ON TWO WHEELS · v1.0}
+\fancyfoot[L]{\footnotesize Independent working paper --- not a lender solvency assessment}
+\fancyfoot[R]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyhead[L]{\small\sffamily STRANDED ASSETS ON TWO WHEELS · v1.0}
+  \fancyfoot[L]{\footnotesize Independent working paper --- not a lender solvency assessment}
+  \fancyfoot[R]{\footnotesize\thepage}
+  \renewcommand{\headrulewidth}{0.3pt}
+  \renewcommand{\footrulewidth}{0.3pt}
+}
+\makeatletter
+\def\fps@figure{H}
+\makeatother
+\setkeys{Gin}{keepaspectratio}
+\begin{document}
+$body$
+\end{document}

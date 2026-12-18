@@ -1,0 +1,61 @@
+outstanding_balance_kes,pre_policy_used_value_kes,post_policy_scrap_value_kes,scrap_value_classification,pre_policy_ltv,post_policy_ltv,pre_policy_over_100pct,post_policy_over_100pct,interpretation
+60000,40000,0,theoretical total-loss bound,1.5,,True,True,assumption combinations; not the share of any lender's loans
+60000,40000,10000,unverified positive stress input,1.5,6.0,True,True,assumption combinations; not the share of any lender's loans
+60000,40000,20000,unverified positive stress input,1.5,3.0,True,True,assumption combinations; not the share of any lender's loans
+60000,40000,40000,unverified positive stress input,1.5,1.5,True,True,assumption combinations; not the share of any lender's loans
+60000,55000,0,theoretical total-loss bound,1.0909090909090908,,True,True,assumption combinations; not the share of any lender's loans
+60000,55000,10000,unverified positive stress input,1.0909090909090908,6.0,True,True,assumption combinations; not the share of any lender's loans
+60000,55000,20000,unverified positive stress input,1.0909090909090908,3.0,True,True,assumption combinations; not the share of any lender's loans
+60000,55000,40000,unverified positive stress input,1.0909090909090908,1.5,True,True,assumption combinations; not the share of any lender's loans
+60000,58500,0,theoretical total-loss bound,1.0256410256410255,,True,True,assumption combinations; not the share of any lender's loans
+60000,58500,10000,unverified positive stress input,1.0256410256410255,6.0,True,True,assumption combinations; not the share of any lender's loans
+60000,58500,20000,unverified positive stress input,1.0256410256410255,3.0,True,True,assumption combinations; not the share of any lender's loans
+60000,58500,40000,unverified positive stress input,1.0256410256410255,1.5,True,True,assumption combinations; not the share of any lender's loans
+60000,70000,0,theoretical total-loss bound,0.8571428571428571,,False,True,assumption combinations; not the share of any lender's loans
+60000,70000,10000,unverified positive stress input,0.8571428571428571,6.0,False,True,assumption combinations; not the share of any lender's loans
+60000,70000,20000,unverified positive stress input,0.8571428571428571,3.0,False,True,assumption combinations; not the share of any lender's loans
+60000,70000,40000,unverified positive stress input,0.8571428571428571,1.5,False,True,assumption combinations; not the share of any lender's loans
+60000,100000,0,theoretical total-loss bound,0.6,,False,True,assumption combinations; not the share of any lender's loans
+60000,100000,10000,unverified positive stress input,0.6,6.0,False,True,assumption combinations; not the share of any lender's loans
+60000,100000,20000,unverified positive stress input,0.6,3.0,False,True,assumption combinations; not the share of any lender's loans
+60000,100000,40000,unverified positive stress input,0.6,1.5,False,True,assumption combinations; not the share of any lender's loans
+90000,40000,0,theoretical total-loss bound,2.25,,True,True,assumption combinations; not the share of any lender's loans
+90000,40000,10000,unverified positive stress input,2.25,9.0,True,True,assumption combinations; not the share of any lender's loans
+90000,40000,20000,unverified positive stress input,2.25,4.5,True,True,assumption combinations; not the share of any lender's loans
+90000,40000,40000,unverified positive stress input,2.25,2.25,True,True,assumption combinations; not the share of any lender's loans
+90000,55000,0,theoretical total-loss bound,1.6363636363636365,,True,True,assumption combinations; not the share of any lender's loans
+90000,55000,10000,unverified positive stress input,1.6363636363636365,9.0,True,True,assumption combinations; not the share of any lender's loans
+90000,55000,20000,unverified positive stress input,1.6363636363636365,4.5,True,True,assumption combinations; not the share of any lender's loans
+90000,55000,40000,unverified positive stress input,1.6363636363636365,2.25,True,True,assumption combinations; not the share of any lender's loans
+90000,58500,0,theoretical total-loss bound,1.5384615384615385,,True,True,assumption combinations; not the share of any lender's loans
+90000,58500,10000,unverified positive stress input,1.5384615384615385,9.0,True,True,assumption combinations; not the share of any lender's loans
+90000,58500,20000,unverified positive stress input,1.5384615384615385,4.5,True,True,assumption combinations; not the share of any lender's loans
+90000,58500,40000,unverified positive stress input,1.5384615384615385,2.25,True,True,assumption combinations; not the share of any lender's loans
+90000,70000,0,theoretical total-loss bound,1.2857142857142858,,True,True,assumption combinations; not the share of any lender's loans
+90000,70000,10000,unverified positive stress input,1.2857142857142858,9.0,True,True,assumption combinations; not the share of any lender's loans
+90000,70000,20000,unverified positive stress input,1.2857142857142858,4.5,True,True,assumption combinations; not the share of any lender's loans
+90000,70000,40000,unverified positive stress input,1.2857142857142858,2.25,True,True,assumption combinations; not the share of any lender's loans
+90000,100000,0,theoretical total-loss bound,0.9,,False,True,assumption combinations; not the share of any lender's loans
+90000,100000,10000,unverified positive stress input,0.9,9.0,False,True,assumption combinations; not the share of any lender's loans
+90000,100000,20000,unverified positive stress input,0.9,4.5,False,True,assumption combinations; not the share of any lender's loans
+90000,100000,40000,unverified positive stress input,0.9,2.25,False,True,assumption combinations; not the share of any lender's loans
+120000,40000,0,theoretical total-loss bound,3.0,,True,True,assumption combinations; not the share of any lender's loans
+120000,40000,10000,unverified positive stress input,3.0,12.0,True,True,assumption combinations; not the share of any lender's loans
+120000,40000,20000,unverified positive stress input,3.0,6.0,True,True,assumption combinations; not the share of any lender's loans
+120000,40000,40000,unverified positive stress input,3.0,3.0,True,True,assumption combinations; not the share of any lender's loans
+120000,55000,0,theoretical total-loss bound,2.1818181818181817,,True,True,assumption combinations; not the share of any lender's loans
+120000,55000,10000,unverified positive stress input,2.1818181818181817,12.0,True,True,assumption combinations; not the share of any lender's loans
+120000,55000,20000,unverified positive stress input,2.1818181818181817,6.0,True,True,assumption combinations; not the share of any lender's loans
+120000,55000,40000,unverified positive stress input,2.1818181818181817,3.0,True,True,assumption combinations; not the share of any lender's loans
+120000,58500,0,theoretical total-loss bound,2.051282051282051,,True,True,assumption combinations; not the share of any lender's loans
+120000,58500,10000,unverified positive stress input,2.051282051282051,12.0,True,True,assumption combinations; not the share of any lender's loans
+120000,58500,20000,unverified positive stress input,2.051282051282051,6.0,True,True,assumption combinations; not the share of any lender's loans
+120000,58500,40000,unverified positive stress input,2.051282051282051,3.0,True,True,assumption combinations; not the share of any lender's loans
+120000,70000,0,theoretical total-loss bound,1.7142857142857142,,True,True,assumption combinations; not the share of any lender's loans
+120000,70000,10000,unverified positive stress input,1.7142857142857142,12.0,True,True,assumption combinations; not the share of any lender's loans
+120000,70000,20000,unverified positive stress input,1.7142857142857142,6.0,True,True,assumption combinations; not the share of any lender's loans
+120000,70000,40000,unverified positive stress input,1.7142857142857142,3.0,True,True,assumption combinations; not the share of any lender's loans
+120000,100000,0,theoretical total-loss bound,1.2,,True,True,assumption combinations; not the share of any lender's loans
+120000,100000,10000,unverified positive stress input,1.2,12.0,True,True,assumption combinations; not the share of any lender's loans
+120000,100000,20000,unverified positive stress input,1.2,6.0,True,True,assumption combinations; not the share of any lender's loans
+120000,100000,40000,unverified positive stress input,1.2,3.0,True,True,assumption combinations; not the share of any lender's loans

@@ -1,0 +1,7 @@
+baseline_id,source_id,year,measure,value,unit,source_reference,notes
+total_new_2w_registrations_2025,EPRA_PSSR_2026,2025,total_new_two_wheeler_registrations,152772,vehicles,Table 4-13,"Market-scale benchmark only; not an estimate of replacement capacity."
+new_e2w_registrations_2025,EPRA_PSSR_2026,2025,new_electric_two_wheeler_registrations,24260,vehicles,Table 4-13,"Electric registration subset; not an estimate of available replacement supply."
+total_new_2w_registrations_2030_projected,EPRA_PSSR_2026,2030,projected_total_new_two_wheeler_registrations,209000,vehicles,Table 6-3,"EPRA central market/LT-LEDS trajectory; projected annual inflow, not available capacity."
+new_e2w_registrations_2030_projected,EPRA_PSSR_2026,2030,projected_new_electric_two_wheeler_registrations,135900,vehicles,Table 6-3,"EPRA central market/LT-LEDS trajectory; projected electric inflow, not available capacity."
+e2w_charging_swap_points_2025,EPRA_PSSR_2026,2025,charging_and_swapping_points,300,points,Table 6-4,"Report's approximate 2025 count; points are not necessarily equivalent to stations."
+e2w_swap_stations_needed_2030,EPRA_PSSR_2026,2030,swap_stations_needed,4600,stations,Table 6-4,"Report's approximate 2030 requirement; station count is not directly comparable with the 2025 point count."
