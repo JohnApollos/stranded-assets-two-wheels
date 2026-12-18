@@ -66,6 +66,5 @@ These are requests for evidence, not recommendations about any named lender or p
 
 **Full report:** `outputs/stranded-assets-two-wheels_v1.0_2026-12.pdf`  
 **Reproducible outputs and provenance:** `outputs/README.md`, `outputs/release_number_audit.csv` and `SOURCES.md`  
-**DOI:** pending Zenodo deposit. **Code and data:** public repository publication pending.
-
-> Independent research by the author; not a lender solvency assessment.
+**DOI:** [10.5281/zenodo.25373028](https://doi.org/10.5281/zenodo.25373028)  
+**Code and data:** [public GitHub repository](https://github.com/JohnApollos/stranded-assets-two-wheels) · **Contact:** [johnapollosolal@gmail.com](mailto:johnapollosolal@gmail.com)

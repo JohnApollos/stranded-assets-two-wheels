@@ -5,6 +5,7 @@ Exposure to Kenya's Proposed 15-Year Motorcycle Retirement Rule
 
 **Creator:** John Apollos Olal Onyango  
 **ORCID:** https://orcid.org/0009-0009-5664-0465  
+**Contact:** johnapollosolal@gmail.com  
 **Affiliation (biographical only):** BSc Data Science & Analytics, JKUAT SCIT  
 **Version:** 1.0.0  
 **Release date:** 18 December 2026  
@@ -44,5 +45,6 @@ incorporated in versioned releases.
 
 ## Deposit status
 
-The author's ORCID is supplied above. This is still a local metadata draft;
-no DOI has been reserved, and no deposit has been created or published.
+The author's ORCID and contact email are supplied above. DOI
+`10.5281/zenodo.25373028` has been reserved; the deposit remains unpublished
+pending release.

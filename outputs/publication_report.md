@@ -30,10 +30,10 @@ keywords:
 \vspace{1.2cm}
 {\small Independent working paper · Version 1.0 · December 2026\par}
 \vspace{0.45cm}
-{\small DOI: pending Zenodo deposit\par}
-{\small Code and data: pending public repository publication; planned URL\\
+{\small DOI: \href{https://doi.org/10.5281/zenodo.25373028}{10.5281/zenodo.25373028}\par}
+{\small Code and data:\\
 \url{https://github.com/JohnApollos/stranded-assets-two-wheels}\par}
-{\small Contact: to be supplied by the author before public release\par}
+{\small Contact: \href{mailto:johnapollosolal@gmail.com}{johnapollosolal@gmail.com}\par}
 \vspace{1.1cm}
 \begin{minipage}{0.84\textwidth}
 \small
@@ -57,7 +57,7 @@ On 10 December 2026, Kenya's Energy and Petroleum Regulatory Authority (EPRA) re
 \begin{center}
 \fbox{\begin{minipage}{0.92\linewidth}
 \textbf{How to cite}\\
-Onyango, J. A. O. (2026). \textit{Stranded assets on two wheels: Modelling asset-finance collateral exposure to Kenya's proposed 15-year motorcycle retirement rule} (Version 1.0). Independent working paper. DOI pending Zenodo deposit.
+Onyango, J. A. O. (2026). \textit{Stranded assets on two wheels: Modelling asset-finance collateral exposure to Kenya's proposed 15-year motorcycle retirement rule} (Version 1.0). Independent working paper. \href{https://doi.org/10.5281/zenodo.25373028}{https://doi.org/10.5281/zenodo.25373028}.
 \end{minipage}}
 \end{center}
 
@@ -237,7 +237,7 @@ The analysis uses Python's standard library. The publication renderer uses Pando
 
 Energy and Petroleum Regulatory Authority (EPRA). (2026, 10 December). *Report on promotion of supply-side regulatory measures for electric two- and three-wheelers*. [Public report](https://www.epra.go.ke/sites/default/files/2026-12/PSSR-Report.pdf). Primary source for registration cohorts, survival parameters, retirement recommendation and projected market denominators.
 
-Onyango, J. A. O. (2026). *Stranded assets on two wheels: Modelling asset-finance collateral exposure to Kenya's proposed 15-year motorcycle retirement rule* (Version 1.0). Independent working paper. DOI pending.
+Onyango, J. A. O. (2026). *Stranded assets on two wheels: Modelling asset-finance collateral exposure to Kenya's proposed 15-year motorcycle retirement rule* (Version 1.0). Independent working paper. [https://doi.org/10.5281/zenodo.25373028](https://doi.org/10.5281/zenodo.25373028).
 
 Stratford, H., & Booysen, M. J. (2026). On-road fuel economy of Nairobi boda-boda motorcycle taxis from fill-to-fill telematics. *African Transport Studies, 4*, 100114. [https://doi.org/10.1016/j.aftran.2026.100114](https://doi.org/10.1016/j.aftran.2026.100114). Citation context only; the reported fuel-economy measure is not a model input. EPRA cites this work in the report text and table notes but does not provide a complete entry in Chapter 11.
 
